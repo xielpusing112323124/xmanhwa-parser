@@ -22,7 +22,14 @@ import java.util.TimeZone
 internal class KumoPoi(context: MangaLoaderContext) :
 	PagedMangaParser(context, MangaParserSource.KUMOPOI, pageSize = 24) {
 
-	override val configKeyDomain = ConfigKey.Domain("beta.kumopoi.com")
+	override val configKeyDomain = ConfigKey.Domain("kumopoi.com", "beta.kumopoi.com")
+
+	override val userAgentKey = ConfigKey.UserAgent(DESKTOP_USER_AGENT)
+
+	override fun onCreateConfig(keys: MutableCollection<ConfigKey<*>>) {
+		super.onCreateConfig(keys)
+		keys.add(userAgentKey)
+	}
 
 	private val apiHost = "api.kumopoi.com"
 	private val cdnHost = "https://kumo.gorae.my.id"
