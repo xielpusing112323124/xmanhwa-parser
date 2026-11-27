@@ -1,4 +1,4 @@
-package org.koitharu.kotatsu.parsers.ksp
+package org.xiel.xmanhwa.parsers.ksp
 
 import java.util.*
 

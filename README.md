@@ -273,9 +273,9 @@ internal class NamaSumber(context: MangaLoaderContext) :
 
 ```
 xmanhwa-parser/
-├── kotatsu-parsers-ksp/   # KSP Annotation processor untuk auto-register sumber
+├── xmanhwa-parsers-ksp/   # KSP Annotation processor untuk auto-register sumber
 ├── src/main/kotlin/
-│   └── org/koitharu/kotatsu/parsers/
+│   └── org/xiel/xmanhwa/parsers/
 │       ├── model/         # Data class: Manga, Chapter, Page, Filter
 │       ├── site/          # Ratusan implementasi parser per bahasa (id, en, ja, dll)
 │       └── util/          # Helper: Jsoup, OkHttp, Coroutines, AES Decryption

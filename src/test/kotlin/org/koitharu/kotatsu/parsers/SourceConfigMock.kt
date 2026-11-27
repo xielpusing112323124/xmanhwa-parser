@@ -1,7 +1,7 @@
-package org.koitharu.kotatsu.parsers
+package org.xiel.xmanhwa.parsers
 
-import org.koitharu.kotatsu.parsers.config.ConfigKey
-import org.koitharu.kotatsu.parsers.config.MangaSourceConfig
+import org.xiel.xmanhwa.parsers.config.ConfigKey
+import org.xiel.xmanhwa.parsers.config.MangaSourceConfig
 
 internal class SourceConfigMock : MangaSourceConfig {
 

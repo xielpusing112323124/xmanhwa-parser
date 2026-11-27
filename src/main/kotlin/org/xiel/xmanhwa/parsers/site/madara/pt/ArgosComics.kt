@@ -1,0 +1,12 @@
+package org.xiel.xmanhwa.parsers.site.madara.pt
+
+import org.xiel.xmanhwa.parsers.MangaLoaderContext
+import org.xiel.xmanhwa.parsers.MangaSourceParser
+import org.xiel.xmanhwa.parsers.model.MangaParserSource
+import org.xiel.xmanhwa.parsers.site.madara.MadaraParser
+import org.xiel.xmanhwa.parsers.Broken
+
+@Broken
+@MangaSourceParser("ARGOSCOMICS", "ArgosComics", "pt")
+internal class ArgosComics(context: MangaLoaderContext) :
+	MadaraParser(context, MangaParserSource.ARGOSCOMICS, "argoscomic.com")

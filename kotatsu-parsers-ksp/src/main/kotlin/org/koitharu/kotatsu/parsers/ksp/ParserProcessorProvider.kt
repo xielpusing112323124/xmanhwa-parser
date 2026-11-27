@@ -1,4 +1,4 @@
-package org.koitharu.kotatsu.parsers.ksp
+package org.xiel.xmanhwa.parsers.ksp
 
 import com.google.devtools.ksp.processing.SymbolProcessor
 import com.google.devtools.ksp.processing.SymbolProcessorEnvironment

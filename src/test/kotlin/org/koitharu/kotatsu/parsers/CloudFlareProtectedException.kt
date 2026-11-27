@@ -1,4 +1,4 @@
-package org.koitharu.kotatsu.parsers
+package org.xiel.xmanhwa.parsers
 
 import okhttp3.Headers
 import okio.IOException

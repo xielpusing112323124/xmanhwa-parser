@@ -1,0 +1,30 @@
+package org.xiel.xmanhwa.parsers.site.madara.id
+
+import okhttp3.Headers
+import org.xiel.xmanhwa.parsers.MangaLoaderContext
+import org.xiel.xmanhwa.parsers.MangaSourceParser
+import org.xiel.xmanhwa.parsers.config.ConfigKey
+import org.xiel.xmanhwa.parsers.model.MangaParserSource
+import org.xiel.xmanhwa.parsers.site.madara.MadaraParser
+import java.util.*
+
+@MangaSourceParser("MGKOMIK", "MgKomik", "id")
+internal class Mgkomik(context: MangaLoaderContext) :
+	MadaraParser(context, MangaParserSource.MGKOMIK, "id.mgkomik.cc", 20) {
+
+	override fun onCreateConfig(keys: MutableCollection<ConfigKey<*>>) {
+		super.onCreateConfig(keys)
+		keys.add(ConfigKey.InterceptCloudflare(defaultValue = true))
+	}
+
+	override val tagPrefix = "genres/"
+	override val listUrl = "komik/"
+	override val datePattern = "dd MMM yy"
+	override val stylePage = ""
+	override val sourceLocale: Locale = Locale.ENGLISH
+
+	override fun getRequestHeaders(): Headers = super.getRequestHeaders().newBuilder()
+		.add("Accept-Language", "id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7")
+		.add("Referer", "https://$domain/")
+		.build()
+}

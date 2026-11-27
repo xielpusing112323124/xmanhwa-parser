@@ -1,0 +1,12 @@
+package org.xiel.xmanhwa.parsers.site.madara.en
+
+import org.xiel.xmanhwa.parsers.Broken
+import org.xiel.xmanhwa.parsers.MangaLoaderContext
+import org.xiel.xmanhwa.parsers.MangaSourceParser
+import org.xiel.xmanhwa.parsers.model.MangaParserSource
+import org.xiel.xmanhwa.parsers.site.madara.MadaraParser
+
+@Broken
+@MangaSourceParser("MANGA1001", "Manga1001", "en")
+internal class Manga1001(context: MangaLoaderContext) :
+	MadaraParser(context, MangaParserSource.MANGA1001, "manga-1001.com", 10)

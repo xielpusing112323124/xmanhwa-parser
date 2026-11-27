@@ -1,0 +1,10 @@
+package org.xiel.xmanhwa.parsers.site.madara.ar
+
+import org.xiel.xmanhwa.parsers.MangaLoaderContext
+import org.xiel.xmanhwa.parsers.MangaSourceParser
+import org.xiel.xmanhwa.parsers.model.MangaParserSource
+import org.xiel.xmanhwa.parsers.site.madara.MadaraParser
+
+@MangaSourceParser("MANGAROSE", "MangaRose", "ar")
+internal class MangaRose(context: MangaLoaderContext) :
+	MadaraParser(context, MangaParserSource.MANGAROSE, "mangarose.net", pageSize = 20)

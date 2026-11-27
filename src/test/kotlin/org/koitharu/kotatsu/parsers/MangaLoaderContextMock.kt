@@ -1,4 +1,4 @@
-package org.koitharu.kotatsu.parsers
+package org.xiel.xmanhwa.parsers
 
 import com.koushikdutta.quack.QuackContext
 import okhttp3.MediaType.Companion.toMediaTypeOrNull
@@ -6,13 +6,13 @@ import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.Response
 import okhttp3.ResponseBody.Companion.toResponseBody
-import org.koitharu.kotatsu.parsers.bitmap.Bitmap
-import org.koitharu.kotatsu.parsers.config.MangaSourceConfig
-import org.koitharu.kotatsu.parsers.model.MangaSource
-import org.koitharu.kotatsu.parsers.network.UserAgents
-import org.koitharu.kotatsu.parsers.util.await
-import org.koitharu.kotatsu.parsers.util.requireBody
-import org.koitharu.kotatsu.test_util.BitmapTestImpl
+import org.xiel.xmanhwa.parsers.bitmap.Bitmap
+import org.xiel.xmanhwa.parsers.config.MangaSourceConfig
+import org.xiel.xmanhwa.parsers.model.MangaSource
+import org.xiel.xmanhwa.parsers.network.UserAgents
+import org.xiel.xmanhwa.parsers.util.await
+import org.xiel.xmanhwa.parsers.util.requireBody
+import org.xiel.xmanhwa.test_util.BitmapTestImpl
 import java.awt.image.BufferedImage
 import java.security.SecureRandom
 import java.security.cert.X509Certificate

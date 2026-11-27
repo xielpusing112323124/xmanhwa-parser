@@ -1,10 +1,10 @@
-package org.koitharu.kotatsu.parsers
+package org.xiel.xmanhwa.parsers
 
 import okhttp3.Interceptor
 import okhttp3.Request
 import okhttp3.Response
-import org.koitharu.kotatsu.parsers.model.MangaParserSource
-import org.koitharu.kotatsu.parsers.model.MangaSource
+import org.xiel.xmanhwa.parsers.model.MangaParserSource
+import org.xiel.xmanhwa.parsers.model.MangaSource
 
 private const val HEADER_REFERER = "Referer"
 

@@ -1,9 +1,9 @@
-package org.koitharu.kotatsu.parsers
+package org.xiel.xmanhwa.parsers
 
 import okhttp3.Interceptor
 import okhttp3.Response
 import okhttp3.internal.closeQuietly
-import org.koitharu.kotatsu.parsers.network.CloudFlareHelper
+import org.xiel.xmanhwa.parsers.network.CloudFlareHelper
 
 internal class CloudFlareInterceptor : Interceptor {
 

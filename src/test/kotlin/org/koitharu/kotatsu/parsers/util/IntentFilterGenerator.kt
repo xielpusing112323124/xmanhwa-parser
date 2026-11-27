@@ -1,9 +1,9 @@
-package org.koitharu.kotatsu.parsers.util
+package org.xiel.xmanhwa.parsers.util
 
 import org.junit.jupiter.api.Test
-import org.koitharu.kotatsu.parsers.MangaLoaderContextMock
-import org.koitharu.kotatsu.parsers.model.MangaParserSource
-import org.koitharu.kotatsu.parsers.newParser
+import org.xiel.xmanhwa.parsers.MangaLoaderContextMock
+import org.xiel.xmanhwa.parsers.model.MangaParserSource
+import org.xiel.xmanhwa.parsers.newParser
 import java.io.File
 
 class IntentFilterGenerator {

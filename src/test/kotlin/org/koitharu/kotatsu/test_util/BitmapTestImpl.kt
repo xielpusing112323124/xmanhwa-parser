@@ -1,7 +1,7 @@
-package org.koitharu.kotatsu.test_util
+package org.xiel.xmanhwa.test_util
 
-import org.koitharu.kotatsu.parsers.bitmap.Bitmap
-import org.koitharu.kotatsu.parsers.bitmap.Rect
+import org.xiel.xmanhwa.parsers.bitmap.Bitmap
+import org.xiel.xmanhwa.parsers.bitmap.Rect
 import java.awt.image.BufferedImage
 import java.io.ByteArrayOutputStream
 import javax.imageio.ImageIO

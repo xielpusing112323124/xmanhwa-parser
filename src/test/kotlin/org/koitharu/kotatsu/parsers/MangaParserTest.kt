@@ -1,20 +1,20 @@
-package org.koitharu.kotatsu.parsers
+package org.xiel.xmanhwa.parsers
 
 import kotlinx.coroutines.test.runTest
 import okhttp3.HttpUrl
 import org.junit.jupiter.api.Assertions
 import org.junit.jupiter.api.Disabled
 import org.junit.jupiter.params.ParameterizedTest
-import org.koitharu.kotatsu.parsers.core.PagedMangaParser
-import org.koitharu.kotatsu.parsers.core.SinglePageMangaParser
-import org.koitharu.kotatsu.parsers.model.*
-import org.koitharu.kotatsu.parsers.model.search.MangaSearchQuery
-import org.koitharu.kotatsu.parsers.model.search.QueryCriteria
-import org.koitharu.kotatsu.parsers.model.search.QueryCriteria.Include
-import org.koitharu.kotatsu.parsers.model.search.SearchableField.*
-import org.koitharu.kotatsu.parsers.util.medianOrNull
-import org.koitharu.kotatsu.parsers.util.mimeType
-import org.koitharu.kotatsu.test_util.*
+import org.xiel.xmanhwa.parsers.core.PagedMangaParser
+import org.xiel.xmanhwa.parsers.core.SinglePageMangaParser
+import org.xiel.xmanhwa.parsers.model.*
+import org.xiel.xmanhwa.parsers.model.search.MangaSearchQuery
+import org.xiel.xmanhwa.parsers.model.search.QueryCriteria
+import org.xiel.xmanhwa.parsers.model.search.QueryCriteria.Include
+import org.xiel.xmanhwa.parsers.model.search.SearchableField.*
+import org.xiel.xmanhwa.parsers.util.medianOrNull
+import org.xiel.xmanhwa.parsers.util.mimeType
+import org.xiel.xmanhwa.test_util.*
 import kotlin.time.Duration.Companion.minutes
 
 //@ExtendWith(AuthCheckExtension::class)

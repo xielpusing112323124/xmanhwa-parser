@@ -1,18 +1,18 @@
-package org.koitharu.kotatsu.parsers.util
+package org.xiel.xmanhwa.parsers.util
 
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Test
 import org.junit.jupiter.api.assertThrows
-import org.koitharu.kotatsu.parsers.model.ContentRating
-import org.koitharu.kotatsu.parsers.model.ContentType.MANGA
-import org.koitharu.kotatsu.parsers.model.ContentType.MANHUA
-import org.koitharu.kotatsu.parsers.model.Demographic.SEINEN
-import org.koitharu.kotatsu.parsers.model.MangaParserSource
-import org.koitharu.kotatsu.parsers.model.MangaState
-import org.koitharu.kotatsu.parsers.model.MangaTag
-import org.koitharu.kotatsu.parsers.model.search.MangaSearchQuery
-import org.koitharu.kotatsu.parsers.model.search.QueryCriteria.*
-import org.koitharu.kotatsu.parsers.model.search.SearchableField.*
+import org.xiel.xmanhwa.parsers.model.ContentRating
+import org.xiel.xmanhwa.parsers.model.ContentType.MANGA
+import org.xiel.xmanhwa.parsers.model.ContentType.MANHUA
+import org.xiel.xmanhwa.parsers.model.Demographic.SEINEN
+import org.xiel.xmanhwa.parsers.model.MangaParserSource
+import org.xiel.xmanhwa.parsers.model.MangaState
+import org.xiel.xmanhwa.parsers.model.MangaTag
+import org.xiel.xmanhwa.parsers.model.search.MangaSearchQuery
+import org.xiel.xmanhwa.parsers.model.search.QueryCriteria.*
+import org.xiel.xmanhwa.parsers.model.search.SearchableField.*
 import java.util.*
 
 class ConvertToMangaListFilterTest {

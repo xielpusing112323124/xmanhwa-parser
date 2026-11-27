@@ -1,10 +1,10 @@
-package org.koitharu.kotatsu.parsers.util
+package org.xiel.xmanhwa.parsers.util
 
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assertions
 import org.junit.jupiter.api.Test
-import org.koitharu.kotatsu.parsers.MangaLoaderContextMock
-import org.koitharu.kotatsu.parsers.model.MangaParserSource
+import org.xiel.xmanhwa.parsers.MangaLoaderContextMock
+import org.xiel.xmanhwa.parsers.model.MangaParserSource
 import kotlin.time.Duration.Companion.minutes
 
 internal class LinkResolverTest {

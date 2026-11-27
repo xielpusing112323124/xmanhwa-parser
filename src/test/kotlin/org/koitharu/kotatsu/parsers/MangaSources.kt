@@ -1,7 +1,7 @@
-package org.koitharu.kotatsu.parsers
+package org.xiel.xmanhwa.parsers
 
 import org.junit.jupiter.params.provider.EnumSource
-import org.koitharu.kotatsu.parsers.model.MangaParserSource
+import org.xiel.xmanhwa.parsers.model.MangaParserSource
 
 // Change 'names' to test specified parsers
 @EnumSource(MangaParserSource::class, names = [], mode = EnumSource.Mode.INCLUDE)
